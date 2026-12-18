@@ -1,0 +1,81 @@
+/* Study artifact house style: navy + brick terracotta, Fraunces + IBM Plex. */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Palette */
+  --navy: #14213d;          /* primary text, headers */
+  --navy-deep: #0b1526;     /* header bands, footers */
+  --terracotta: #b45a3c;    /* brick accent: emphasis, links, active states */
+  --terracotta-soft: #d9825f;
+  --bg: #faf7f2;            /* warm off-white page background */
+  --card: #f1ebe1;          /* muted sand card background */
+  --line: #d8cfc0;
+  --ink-muted: #5a6270;
+
+  /* Epistemic labels */
+  --sourced: #2f6b4f;       /* green */
+  --inferred: #b45a3c;      /* terracotta */
+  --uncertain: #8a6d1f;     /* ochre */
+
+  /* Type */
+  --font-head: 'Fraunces', Georgia, serif;
+  --font-body: 'IBM Plex Sans', -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--navy);
+  line-height: 1.6;
+  margin: 0;
+}
+
+h1, h2, h3 { font-family: var(--font-head); }
+h1 { font-weight: 700; }
+h2 { font-weight: 600; border-bottom: 2px solid var(--terracotta); padding-bottom: .3rem; }
+
+.wrap { max-width: 760px; margin: 0 auto; padding: 1.25rem; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+
+.mono, .num { font-family: var(--font-mono); }
+
+/* Epistemic labels: use as <span class="label sourced">SOURCED · Case exhibit 3</span> */
+.label {
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: .1rem .45rem;
+  border-radius: 4px;
+  color: #fff;
+  vertical-align: middle;
+}
+.label.sourced   { background: var(--sourced); }
+.label.inferred  { background: var(--inferred); }
+.label.uncertain { background: var(--uncertain); }
+
+.source-attr {
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  color: var(--ink-muted);
+}
+
+button, .tab {
+  font-family: var(--font-body);
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: .5rem 1rem;
+  cursor: pointer;
+}
+button:hover, .tab.active { background: var(--terracotta); }

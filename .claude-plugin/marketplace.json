@@ -1,0 +1,12 @@
+{
+  "name": "parth-skills",
+  "description": "Agent skills for management decisions, consulting, writing, research and building with AI",
+  "owner": { "name": "Parth Agrawal" },
+  "plugins": [
+    {
+      "name": "parth-skills",
+      "source": "./",
+      "description": "19 skills: management frameworks, consulting, writing, research and building with AI"
+    }
+  ]
+}

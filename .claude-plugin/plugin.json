@@ -1,0 +1,7 @@
+{
+  "name": "parth-skills",
+  "description": "Agent skills for management decisions, consulting, writing, research and building with AI",
+  "author": { "name": "Parth Agrawal", "url": "https://github.com/agrawalparth08" },
+  "repository": "https://github.com/agrawalparth08/parth-skills",
+  "license": "MIT"
+}
